@@ -18,8 +18,8 @@
     "url": "https://github.com/wuding-card/wuding3-server/issues"
   },
   "dependencies": {
-    "express": "^4.17.2",
-    "socket.io": "^4.4.1",
+    "express": "^4.22.0",
+    "socket.io": "^4.8.3",
     "ts-node": "^10.4.0",
     "winston": "^3.8.1",
     "@koishijs/utils": "^6.1.0",
